@@ -20,7 +20,6 @@ A simple GNOME menu launcher creator with GUI, written in Python.
 
 1. Clone this repository:
 
-```bash
 git clone https://github.com/aliiafshar/mnome.git
 cd mnome
 
